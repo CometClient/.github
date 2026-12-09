@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/haaku-tv"><img src="https://img.shields.io/github/stars/CometClient?affiliations=OWNER&style=flat-square&logo=github&logoColor=E85897&label=Stars&labelColor=0d0d0d&color=D04C8D" alt="Stars"></a> <a href="https://github.com/haaku-tv"><img src="https://img.shields.io/github/followers/CometClient?style=flat-square&logo=github&logoColor=E85897&label=Followers&labelColor=0d0d0d&color=D04C8D" alt="Followers"></a>
+  <img src="https://img.shields.io/github/stars/CometClient?affiliations=OWNER&style=flat-square&logo=github&logoColor=E85897&label=Stars&labelColor=0d0d0d&color=D04C8D" alt="Stars"> <img src="https://img.shields.io/github/followers/CometClient?style=flat-square&logo=github&logoColor=E85897&label=Followers&labelColor=0d0d0d&color=D04C8D" alt="Followers">
 </p>
 
 <h3 align="center">Comet Client</h3>
