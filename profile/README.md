@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://i.imgur.com/wjulXh6.png" alt="Comet Client"/>
+  <img src="https://cdn.uira.live/u/l4MEUK.png" alt="Comet Client"/>
 </p>
 
 <p align="center">
