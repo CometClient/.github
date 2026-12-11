@@ -1,9 +1,12 @@
 <p align="center">
-  <img src="https://cdn.uira.live/u/l4MEUK.png" alt="Comet Client"/>
+  <img src="https://cdn.uira.live/u/l4MEUK.png"
+       alt="Comet Client"
+       width="700"
+       style="border-radius: 20px;">
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/github/stars/CometClient?affiliations=OWNER&style=flat-square&logo=github&logoColor=E85897&label=Stars&labelColor=0d0d0d&color=D04C8D" alt="Stars"> <img src="https://img.shields.io/github/followers/CometClient?style=flat-square&logo=github&logoColor=E85897&label=Followers&labelColor=0d0d0d&color=D04C8D" alt="Followers">
+  <img src="https://img.shields.io/github/stars/CometClient?affiliations=OWNER&style=flat-square&logo=github&logoColor=000000&label=Stars&labelColor=dedede&color=d4d4d4" alt="Stars"> <img src="https://img.shields.io/github/followers/CometClient?style=flat-square&logo=github&logoColor=000000&label=Followers&labelColor=dedede&color=d4d4d4" alt="Followers">
 </p>
 
 <h3 align="center">Comet Client</h3>
